@@ -1,7 +1,7 @@
 # 🚖 OLA Ride Insights
 
 **End-to-end ride analytics for OLA Bengaluru (July 2024): Python → MySQL → Power BI → Streamlit.**
-Labmentix Project 8 · Business / Data Analyst batch · by **Vipsa Patel**
+Project 8 of 8 · Built during my Data Analyst Internship at Labmentix (Aug–Nov 2026) · Business / Data Analyst batch · by **Vipsa Patel**
 
 | | Link |
 |---|---|
