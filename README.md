@@ -178,8 +178,11 @@ streamlit run app/app.py
 Expected verification output: `total_rows 103,024 · successful 63,967 · revenue 35,080,467 · avg_km 22.85 → ALL CHECKS PASSED`.
 
 ---
+## 10. How I built it
 
-## 10. Author
+I used AI to help write the SQL and Python code. I framed the business questions, checked every figure against the data, and wrote the findings.
+
+## 11. Author
 
 **Vipsa Patel**
 [LinkedIn](https://www.linkedin.com/in/vipsapatel) · [GitHub](https://github.com/Vipsa2207)﻿# OLA Ride Insights
